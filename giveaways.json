@@ -2,11 +2,37 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-18T05:38:21+00:00",
+  "updated_at_utc": "2026-12-18T15:07:29+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 30,
+  "candidate_count": 31,
   "items": [
+    {
+      "source": "GamerPower",
+      "source_id": 2994,
+      "title": "Breathedge",
+      "source_title": "Breathedge (Steam) Key Giveaway",
+      "type": "Game",
+      "platforms": "PC, Steam",
+      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
+      "worth": "$24.99",
+      "published_date": "2026-12-18 09:00:56",
+      "end_date": "2026-12-19 23:59:00",
+      "status": "Active",
+      "delivery": "external_steam_key",
+      "content_kind": "game_or_other",
+      "gamerpower_url": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
+      "key_region_status": "unknown_no_explicit_ru_block_seen",
+      "pre_filter": {
+        "rejected": false,
+        "reason": null
+      },
+      "ownership": {
+        "owned": true,
+        "reason": "library_title_match"
+      }
+    },
     {
       "source": "GamerPower",
       "source_id": 3893,
@@ -1087,7 +1113,7 @@
             "DualShock Controller Support",
             "Family Sharing"
           ],
-          "short_description": "3on3 FreeStyle: Rebound allows players to Team up for fast-paced street basketball, dive into single-player Career Mode PVE, and grow your skills with dynamic gameplay and enhanced Lumen-powered visuals.",
+          "short_description": "Grab two friends and hit the court in free-to-play 3v3 street basketball. Face rival teams in real-time online PvP with cross-play, find random teammates when your crew is offline, and pick from dozens of characters.",
           "dlc": [
             5665770,
             5471900,

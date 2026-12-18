@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7.0",
-  "updated_at_utc": "2026-12-17T20:38:28+00:00",
+  "updated_at_utc": "2026-12-18T15:07:29+00:00",
   "run_degraded": false,
   "source_errors": [],
   "region": "RU",
@@ -94,7 +94,7 @@
             "DualShock Controller Support",
             "Family Sharing"
           ],
-          "short_description": "3on3 FreeStyle: Rebound allows players to Team up for fast-paced street basketball, dive into single-player Career Mode PVE, and grow your skills with dynamic gameplay and enhanced Lumen-powered visuals.",
+          "short_description": "Grab two friends and hit the court in free-to-play 3v3 street basketball. Face rival teams in real-time online PvP with cross-play, find random teammates when your crew is offline, and pick from dozens of characters.",
           "dlc": [
             5665770,
             5471900,
