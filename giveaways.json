@@ -2,10 +2,10 @@
   "schema_version": "0.7.0",
   "source": "GamerPower",
   "source_attribution": "Data discovery by GamerPower.com",
-  "updated_at_utc": "2026-12-18T20:37:57+00:00",
+  "updated_at_utc": "2026-12-19T19:53:19+00:00",
   "run_degraded": false,
   "source_errors": [],
-  "candidate_count": 33,
+  "candidate_count": 32,
   "items": [
     {
       "source": "GamerPower",
@@ -211,32 +211,6 @@
         ],
         "band": "conditional",
         "explanation": "positive fit: achievements; negative fit: arena_or_competitive_shooter"
-      }
-    },
-    {
-      "source": "GamerPower",
-      "source_id": 2994,
-      "title": "Breathedge",
-      "source_title": "Breathedge (Steam) Key Giveaway",
-      "type": "Game",
-      "platforms": "PC, Steam",
-      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
-      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
-      "worth": "$24.99",
-      "published_date": "2026-12-18 09:00:56",
-      "end_date": "2026-12-19 23:59:00",
-      "status": "Active",
-      "delivery": "external_steam_key",
-      "content_kind": "game_or_other",
-      "gamerpower_url": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "key_region_status": "unknown_no_explicit_ru_block_seen",
-      "pre_filter": {
-        "rejected": false,
-        "reason": null
-      },
-      "ownership": {
-        "owned": true,
-        "reason": "library_title_match"
       }
     },
     {
